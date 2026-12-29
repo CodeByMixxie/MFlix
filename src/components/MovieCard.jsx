@@ -1,8 +1,9 @@
+import { Link } from "react-router";
 export default function MovieCard({ movie }) {
   const year = movie.release_date?.slice(0, 4) || "TBA";
 
   return (
-    <article className="text-left">
+    <Link to={`/movie/${movie.id}`} className="block text-left">
       <div className="aspect-[2/3] overflow-hidden rounded-xl bg-plum-600">
         {movie.poster_path ? (
           <img
@@ -24,6 +25,6 @@ export default function MovieCard({ movie }) {
           <span className="text-olive"> ★ {movie.vote_average.toFixed(1)}</span>
         )}
       </p>
-    </article>
+    </Link>
   );
 }
