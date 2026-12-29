@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-plum-900: #2A0F1E;
+  --color-plum-600: #6E2448;
+  --color-olive: #B5C24A;
+  --color-olive-deep: #6B7A2A;
+  --color-blush: #D9A7BF;
+  --color-cream: #F6F1E7;
+  --font-display: "Thunder", Impact, sans-serif;
+  --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+body {
+  background: var(--color-plum-900);
+  color: var(--color-cream);
+  font-family: var(--font-body);
+}
