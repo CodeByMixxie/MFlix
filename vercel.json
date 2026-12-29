@@ -1,6 +1,12 @@
 {
   "rewrites": [
-    { "source": "/img/:path*", "destination": "https://image.tmdb.org/t/p/:path*" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/img/:path*",
+      "destination": "https://image.tmdb.org/t/p/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }
