@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
 import { useLocation, useNavigate, useParams } from "react-router";
-
+import useWatchlist from "../hooks/useWatchlist";
 export default function MovieDetail() {
   const { id } = useParams();
   const navigate = useNavigate();
   const location = useLocation();
+  const { isSaved, toggle } = useWatchlist();
   const [result, setResult] = useState({ id: null, movie: null });
 
   useEffect(() => {
@@ -60,6 +61,12 @@ export default function MovieDetail() {
               <p className="mt-6 leading-relaxed">
                 {movie.overview || "No plot available yet."}
               </p>
+              <button
+              onClick={() => toggle(movie)}
+              className="mt-6 rounded-full bg-olive text-plum-900 font-bold px-6 py-3"
+              >
+                {isSaved(movie.id) ? "Saved" : "+ Add to watchlist"}
+                </button>
             </div>
           </div>
 
